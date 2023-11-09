@@ -5,11 +5,12 @@ Limited to: nothing.
 Builds your FXG project in the folder provided in config.yml.
 
 Usage:
-`fxg build [PATH]`
+`fxg build [PATH] [--start]`
 
 where
 
 `PATH` = optionally, the project you want to build
+`--start` = if provided, starts a server
 
 ## new
 
